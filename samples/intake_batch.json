@@ -1,0 +1,14 @@
+[
+  {
+    "patient_ref": "PT-1001",
+    "age": 58,
+    "chief_complaint": "Crushing chest pain and shortness of breath for 30 minutes",
+    "notes": "Call back at 555-234-5678 or patient@example.com. Takes lisinopril."
+  },
+  {
+    "patient_ref": "PT-1002",
+    "age": 29,
+    "chief_complaint": "Mild seasonal allergies and runny nose for 3 days",
+    "notes": "No fever. Requesting primary care telehealth visit."
+  }
+]
